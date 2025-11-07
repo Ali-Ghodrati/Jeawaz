@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="assets/fonts/Vazirmatn-font-face.css" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <section class="checkout">
+        <form class="checkout__user mg-b-lg">
+          <h2 class="heading--primary">اطلاعات کاربری <span>شما</span></h2>
+
+          <hr />
+
+          <div class="checkout__address">
+            <div class="checkout__reciver">
+              <h3 class="heading--secondary mg-b-md">اطلاعات تحویل گیرنده</h3>
+
+              <div class="form-grid">
+                <label class="mg-b-md"
+                  >نام و نام خانوادگی
+
+                  <input type="text" name="name" value="علی قدرتی" />
+                </label>
+
+                <label class="mg-b-lg"
+                  >شماره تماس گیرنده
+
+                  <input type="text" name="phone" value="09120745718" />
+                </label>
+              </div>
+            </div>
+
+            <div class="address">
+              <div class="flex mg-b-md">
+                <h3 class="heading--secondary">آدرس تحویل</h3>
+
+                <button class="btn--address">+ انتخاب آدرس</button>
+              </div>
+
+              <div class="form-grid">
+                <label class="mg-b-md"
+                  >استان
+
+                  <div class="select-fix">
+                    <select name="state">
+                      <option value="tehran">تهران</option>
+                    </select>
+                  </div>
+                </label>
+
+                <label class="mg-b-md"
+                  >شهر
+
+                  <div class="select-fix">
+                    <select name="city">
+                      <option value="abali">آبعلی</option>
+                    </select>
+                  </div>
+                </label>
+
+                <label class="mg-b-md"
+                  >پلاک
+
+                  <input type="text" name="plate" value="10" />
+                </label>
+
+                <label class="mg-b-md"
+                  >کدپستی
+
+                  <input type="text" name="postal" value="1611634561" />
+                </label>
+
+                <label class="textarea"
+                  >نشانی پستی
+
+                  <textarea name="address">
+تهران، خیابان ولیعصر، منطقه ۱۲، بلوار کاوه، کوچه ابوذر، پلاک ۱۵
+                  </textarea>
+                </label>
+              </div>
+            </div>
+          </div>
+        </form>
+
+        <div class="checkout__deliveries mg-b-lg">
+          <div class="flex">
+            <h2 class="heading--primary"><span>انتخاب</span> نحوه ارسال</h2>
+
+            <p>3 محصول در سبد خرید</p>
+          </div>
+
+          <hr />
+
+          <ul class="checkout__delivery-list">
+            <li>
+              <label class="checkout__delivery_item active">
+                <input type="checkbox" checked name="" id="" />
+
+                <p>تیپاکس با بیمه (1 تا 3 روز کاری)</p>
+
+                <p>45,000 <span>تومان</span></p>
+              </label>
+            </li>
+
+            <li>
+              <label class="checkout__delivery_item">
+                <input type="checkbox" name="" id="" />
+
+                <p>پست پیشتاز (2 تا 5 روز کاری)</p>
+
+                <p>80,000 <span>تومان</span></p>
+              </label>
+            </li>
+          </ul>
+        </div>
+
+        <div class="checkout__summary">
+          <h2 class="heading--primary">اطلاعات <span>خرید</span></h2>
+
+          <hr />
+
+          <ul class="summary__list">
+            <li class="summary__item">
+              <div class="summary__item-img">
+                <img src="assets/images/475e27a9dd671663eb2133230036d0356212741d.png" alt="" />
+              </div>
+
+              <div class="summary__item-detail">
+                <div class="flex">
+                  <p class="summary__item-title-eng">Hugo Just Different</p>
+
+                  <p class="summary__item-title-vol">100 <span>میل</span></p>
+                </div>
+
+                <p class="summary__item-title-fa">هوگو بوس جاست دیفرنت</p>
+
+                <div class="flex">
+                  <p class="summary__item-price">1,550,000 <span>تومان</span></p>
+
+                  <div class="summary--icons">
+                    <button>
+                      <svg class="icon">
+                        <use xlink:href="./assets/sprite.svg#plus"></use>
+                      </svg>
+                    </button>
+
+                    <span>1</span>
+
+                    <button>
+                      <svg class="icon">
+                        <use xlink:href="./assets/sprite.svg#trash"></use>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="summary__item">
+              <div class="summary__item-img">
+                <img src="assets/images/4e1b2b89e1389cadef3f9cefda802e21f0d91497.png" alt="" />
+              </div>
+
+              <div class="summary__item-detail">
+                <div class="flex">
+                  <p class="summary__item-title-eng">Hugo Just Different</p>
+
+                  <p class="summary__item-title-vol">100 <span>میل</span></p>
+                </div>
+
+                <p class="summary__item-title-fa">هوگو بوس جاست دیفرنت</p>
+
+                <div class="flex">
+                  <p class="summary__item-price">1,550,000 <span>تومان</span></p>
+
+                  <div class="summary--icons">
+                    <button>
+                      <svg class="icon">
+                        <use xlink:href="./assets/sprite.svg#plus"></use>
+                      </svg>
+                    </button>
+
+                    <span>1</span>
+
+                    <button>
+                      <svg class="icon">
+                        <use xlink:href="./assets/sprite.svg#trash"></use>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <li class="summary__item">
+              <div class="summary__item-img">
+                <img src="assets/images/87cc61b3c899bf01130d8b31fc1d83376aff5b93.png" alt="" />
+              </div>
+
+              <div class="summary__item-detail">
+                <div class="flex">
+                  <p class="summary__item-title-eng">Hugo Just Different</p>
+
+                  <p class="summary__item-title-vol">100 <span>میل</span></p>
+                </div>
+
+                <p class="summary__item-title-fa">هوگو بوس جاست دیفرنت</p>
+
+                <div class="flex">
+                  <p class="summary__item-price">1,550,000 <span>تومان</span></p>
+
+                  <div class="summary--icons">
+                    <button>
+                      <svg class="icon">
+                        <use xlink:href="./assets/sprite.svg#plus"></use>
+                      </svg>
+                    </button>
+
+                    <span>1</span>
+
+                    <button>
+                      <svg class="icon">
+                        <use xlink:href="./assets/sprite.svg#trash"></use>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+
+          <div class="summary__result mg-b-md">
+            <div class="flex summary__result-content">
+              <p>خرید شما :</p>
+
+              <p>1,450,000 <span>تومان</span></p>
+            </div>
+
+            <div class="flex summary__result-content">
+              <p>هزینه ارسال :</p>
+
+              <p>0 <span>تومان</span></p>
+            </div>
+
+            <hr class="summary__line-break" />
+
+            <div class="flex summary__result-total">
+              <p>مبلغ قابل پرداخت :</p>
+
+              <p>8,450,000 <span>تومان</span></p>
+            </div>
+          </div>
+
+          <div class="summary__payment mg-b-md">
+            <img src="assets/images/Frame 2147224479.png" alt="" />
+
+            <p>پرداخت امن با کارت های عضو شتاب از طریق <span>درگاه زیبال</span></p>
+          </div>
+
+          <button type="submit" class="btn--submit">پرداخت و خرید محصول</button>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
